@@ -1,5 +1,6 @@
 # Simulating MeerKAT Beamshape
-## Simulating beamshape and UV-coverage using CASA, makems and simms.
+## Simulating beamshape and UV-coverage
+Uses CASA, makems and simms.  
 Ruby van Rooyen & Maciej Serylak
 
 ### Requires
@@ -8,20 +9,29 @@ Ruby van Rooyen & Maciej Serylak
     - `./installCASA.sh -f casa-release-4.5.3-el6.tar.gz`
 - [simms](https://github.com/SpheMakh/simms)
     - `pip install simms`
-- makems and pyxis from [radio-astro](https://launchpad.net/~radio-astro/+archive/ubuntu/main)
-    - Add the Radio-Astro Ubuntu PPA repository using the instruction provided in the description on: https://launchpad.net/~radio-astro/+archive/ubuntu/main
+- makems and pyxis from [radio-astro](https://launchpad.net/~radio-astro/+archive/ubuntu/main)  
+Add the Radio-Astro Ubuntu PPA repository using the instruction provided in the description on: https://launchpad.net/~radio-astro/+archive/ubuntu/main
     - `sudo aptitude install makems`
     - `pip install pyxis`
 - python libraries
 astropy, matplotlib, numpy
 
 ### Software
-Create an input file for simms.
-This can be done for various predefined subarrays, or the whole MeerKAT array
-To show predefined subarrays
-python mkat_simms_setup.py --sub ?
-Generate a detailed map of the selected subarray
-python mkat_simms_setup.py --sub mkatcore --map -v
+Create an input file for simms.  
+This can be done for various predefined subarrays, or the whole MeerKAT array.
+- The default is to create a file for the entire MeerKAT (mkat) array  
+    `python mkat_simms_setup.py`
+- To select another subarray, use the --sub option
+    - To show predefined subarrays  
+        `python mkat_simms_setup.py --sub ?`
+    - Create subarray input file for simms  
+        `python mkat_simms_setup.py --sub mkatcore`
+    - Additionally generate a detailed map of the selected subarray  
+        `python mkat_simms_setup.py --sub mkatcore --map -v`
+
+Creating a CASA antenna table
+simms -T MeerKAT -n MeerKAT64.MS -t ascii -cs enu -l mkat_antennas -dec -30d42m48s -ra 0h0m0s -st 1 -dt 60 mkat_antennas.enu
+
 
 
 
@@ -48,26 +58,8 @@ git clone git@github.com:SpheMakh/simms.git
 cd simms/
 pip install .
 
-Creating subarray
-Source Code
-https://github.com/rubyvanrooyen/katcomm/tree/master/Users/ruby/ar1_devel/subarrays 
-Implementation
-Show MeerKAT array layout
-python build_array.py --mkat --ar2 -v -o
 
 
-
-
-Show antenna configuration in subarray in relation to MeerKAT layout
-python build_array.py --sub m64core -v
-python build_array.py --sub ?
-ar1, ar2, m32core, m32wide, m32gena1, m32gena0, m32genb0, m32genb1, m64core, m64full
-
-Create an input file for simms
-python create_simms_inputfile.py mkat
-SIMMS output file written to mkat_antennas.enu
-
-Display subarray
 Creating a CASA antenna table
 simms -T MeerKAT -n MeerKAT64.MS -t ascii -cs enu -l mkat_antennas -dec -30d42m48s -ra 0h0m0s -st 1 -dt 60 mkat_antennas.enu
 mv MeerKAT64.MS/ANTENNA/ configurations/MeerKAT64_ANTENNAS

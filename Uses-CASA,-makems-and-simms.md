@@ -11,8 +11,7 @@ Ruby van Rooyen & Maciej Serylak
 - makems and pyxis from [radio-astro](https://launchpad.net/~radio-astro/+archive/ubuntu/main)  
 Add the Radio-Astro Ubuntu PPA repository using the instruction provided in the description on: https://launchpad.net/~radio-astro/+archive/ubuntu/main
     - `sudo aptitude install makems`
-- python libraries
-astropy, matplotlib, numpy
+- python libraries: astropy, matplotlib, numpy
 
 ### Software
 #### Create an input file for simms.  
@@ -21,9 +20,12 @@ This can be done for various predefined subarrays, or the whole MeerKAT array.
     `python mkat_simms_setup.py`
 - To select another subarray, use the --sub option
     - To show predefined subarrays  
-        `python mkat_simms_setup.py --sub ?`
+        `python mkat_simms_setup.py --sub ?`  
+        _Known subarray configurations:_  
+	    _ar1, ar2, mkatcore, mkat_
     - Create subarray input file for simms  
         `python mkat_simms_setup.py --sub mkatcore`
+![SimpleSubarrayDisplay](https://drive.google.com/file/d/0B9LXilQraK_qMld0RVlQemplQ1k/view?usp=sharing)
     - Additionally generate a detailed map of the selected subarray  
         `python mkat_simms_setup.py --sub mkatcore --map -v`
 

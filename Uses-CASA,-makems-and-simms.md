@@ -25,7 +25,7 @@ This can be done for various predefined subarrays, or the whole MeerKAT array.
 	    _ar1, ar2, mkatcore, mkat_
     - Create subarray input file for simms  
         `python mkat_simms_setup.py --sub mkatcore`
-![SimpleSubarrayDisplay](https://drive.google.com/file/d/0B9LXilQraK_qMld0RVlQemplQ1k/view?usp=sharing)
+![SimpleSubarrayDisplay](https://drive.google.com/open?id=0B9LXilQraK_qMld0RVlQemplQ1k)
     - Additionally generate a detailed map of the selected subarray  
         `python mkat_simms_setup.py --sub mkatcore --map -v`
 

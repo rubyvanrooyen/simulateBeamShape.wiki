@@ -1,10 +1,14 @@
 # Beamshape Simulations for MeerKAT
 ## Beamshape at various angles (Griffin production)
+Basic equations from Thompson (Chap 4) and Oleg's Fundamentals course  
+https://github.com/ratt-ru/ratt-interferometry-course/issues/2  
+http://nbviewer.ipython.org/github/ratt-ru/ratt-interferometry-course/blob/master/ipython-notebooks/aperture-synthesis.ipynb  
+
 
 ## Beamshape using CASA and simms
+Follow details from wiki page [Uses CASA, makems and simms](https://github.com/rubyvanrooyen/simulateBeamShape/wiki/Uses-CASA,-makems-and-simms)
 - Do most work using a helper bash script  
 `./mkat_with_simms_and_casa.sh -s mkat`  
-Follow details from wiki page [Uses CASA, makems and simms](https://github.com/rubyvanrooyen/simulateBeamShape/wiki/Uses-CASA,-makems-and-simms)
 - For the moment the last section needs CASA (will be updated later to be direct part of the script)  
 CASA instructions will be printed to screen (example)  
 _Run CASA to simulate beam_  

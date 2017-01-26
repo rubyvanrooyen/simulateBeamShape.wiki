@@ -13,7 +13,7 @@ _Run CASA to simulate beam_
 `imview(raster={'file': 'mkat.psf', 'colormap': 'Misc. 1: Isophotes', 'scaling': -1}, out='mkat_psf.png')`
 ![mkat_psf.png](https://github.com/rubyvanrooyen/simulateBeamShape/blob/master/output/mkat_psf.png)
 
-## Quick look at the UV-coverage
+### Quick look at the UV-coverage
 - `git clone git@github.com:SpheMakh/pyxis.git`
 - `cd pyxis/`
 - `pip install .`

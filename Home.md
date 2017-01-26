@@ -1,1 +1,14 @@
-Welcome to the simulateBeamShape wiki!
+# Beamshape Simulations for MeerKAT
+## Beamshape at various angles (Griffin production)
+
+## Beamshape using CASA and simms
+- Do most work using a helper bash script  
+`./mkat_with_simms_and_casa.sh -s mkat`
+- For the moment the last section needs CASA (will be updated later to be direct part of the script)  
+CASA instructions will be printed to screen (example)  
+_Run CASA to simulate beam_  
+`casa --log2term`  
+`clean(vis='mkat.MS',niter=0, imagename='mkat')`  
+`imview(raster={'file': 'mkat.psf', 'colormap': 'Misc. 1: Isophotes', 'scaling': -1}, out='mkat_psf.png')`
+![mkat_psf.png](https://github.com/rubyvanrooyen/simulateBeamShape/blob/master/output/mkat_psf.png)
+- Follow details from wiki page [Uses CASA, makems and simms](https://github.com/rubyvanrooyen/simulateBeamShape/wiki/Uses-CASA,-makems-and-simms)

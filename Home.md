@@ -1,10 +1,4 @@
 # Beamshape Simulations for MeerKAT
-## Beamshape at various angles (Griffin production)
-Basic equations from Thompson (Chap 4) and Oleg's Fundamentals course  
-https://github.com/ratt-ru/ratt-interferometry-course/issues/2  
-http://nbviewer.ipython.org/github/ratt-ru/ratt-interferometry-course/blob/master/ipython-notebooks/aperture-synthesis.ipynb  
-
-
 ## Beamshape using CASA and simms
 Follow details from wiki page [Uses CASA, makems and simms](https://github.com/rubyvanrooyen/simulateBeamShape/wiki/Uses-CASA,-makems-and-simms)
 - Do most work using a helper bash script  
@@ -23,3 +17,12 @@ _Run CASA to simulate beam_
 - `pip install .`
 - `pyxis mkat.MS ms.plot_uvcov`
 ![pyxis_mkat_uv_coverage](https://github.com/rubyvanrooyen/simulateBeamShape/blob/master/output/pyxis_mkat_uv_coverage.png)
+
+## Beamshape at various angles (Griffin production)
+Basic equations from Thompson (Chap 4) and Oleg's Fundamentals course  
+https://github.com/ratt-ru/ratt-interferometry-course/issues/2  
+http://nbviewer.ipython.org/github/ratt-ru/ratt-interferometry-course/blob/master/ipython-notebooks/aperture-synthesis.ipynb  
+
+`python uv_coverage.py --sub mkat --dec -60 -v`
+
+`python uv_coverage.py --sub mkat --dec 30 -v`
